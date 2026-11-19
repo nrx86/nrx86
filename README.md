@@ -66,36 +66,43 @@ I enjoy turning what I learn into projects, experimenting with frontend interfac
 
 ## `03` — Selected Projects
 
+A collection of projects where I experiment, build, and turn ideas into working applications.
+
 <div align="center">
 
+<a href="https://github.com/nrx86/nextbites">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=nrx86&repo=nextbites&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1&icon_color=8B5CF6&border_color=334155" alt="NextBites repository card" />
+</a>
 <a href="https://github.com/nrx86/PixelPulse">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=nrx86&repo=PixelPulse&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1&icon_color=8B5CF6&border_color=334155" alt="PixelPulse repository card" />
 </a>
+
 <a href="https://github.com/nrx86/Project-Atlas">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=nrx86&repo=Project-Atlas&bg_color=0D1117&title_color=A78BFA&text_color=CBD5E1&icon_color=38BDF8&border_color=334155" alt="Project Atlas repository card" />
 </a>
-
 <a href="https://github.com/nrx86/product-showcase">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=nrx86&repo=product-showcase&bg_color=0D1117&title_color=F472B6&text_color=CBD5E1&icon_color=38BDF8&border_color=334155" alt="Product Showcase repository card" />
 </a>
+
 <a href="https://github.com/nrx86/NR86-portfolio">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=nrx86&repo=NR86-portfolio&bg_color=0D1117&title_color=34D399&text_color=CBD5E1&icon_color=38BDF8&border_color=334155" alt="NR86 Portfolio repository card" />
 </a>
 
 </div>
 
-### 🌐 More from my workspace
+### 🌐 Project Showcase
 
 | Project | What's inside |
 |:--|:--|
-| [🖼️ PixelPulse](https://github.com/nrx86/PixelPulse) | Image discovery and API integration |
-| [⚙️ Project Atlas](https://github.com/nrx86/Project-Atlas) | Hands-on development and Git workflow practice |
-| [🛍️ Product Showcase](https://github.com/nrx86/product-showcase) | Typed, reusable components with TypeScript |
-| [🌌 NR86 Portfolio](https://github.com/nrx86/NR86-portfolio) | My personal portfolio and developer identity |
-| [📋 To-Do App](https://github.com/nrx86/To-Do-App) | CSS-focused web project |
-| [🧪 CA-Assessment](https://github.com/nrx86/CA-Assessment) | Python coding and assessment practice |
-| [🌐 DevFolio](https://github.com/nrx86/DevFolio) | Web layout and frontend practice |
-| [📚 Programming Languages](https://github.com/nrx86/Programming-Languages) | Programming exercises and notebooks |
+| [🍔 NextBites](https://github.com/nrx86/nextbites) | A recipe discovery app featuring dynamic recipe pages, error handling, and GitHub Pages deployment. |
+| [🖼️ PixelPulse](https://github.com/nrx86/PixelPulse) | An image discovery experience exploring API integration and interactive frontend design. |
+| [⚙️ Project Atlas](https://github.com/nrx86/Project-Atlas) | A hands-on development workspace for practising coding, environment setup, and Git workflows. |
+| [🛍️ Product Showcase](https://github.com/nrx86/product-showcase) | A product-focused frontend project built around reusable, type-safe TypeScript components. |
+| [🌌 NR86 Portfolio](https://github.com/nrx86/NR86-portfolio) | My personal developer portfolio showcasing my work, skills, and coding journey. |
+| [📋 To-Do App](https://github.com/nrx86/To-Do-App) | A task management interface focused on CSS styling and frontend fundamentals. |
+| [🧪 CA-Assessment](https://github.com/nrx86/CA-Assessment) | A collection of Python coding exercises and programming assessment solutions. |
+| [🌐 DevFolio](https://github.com/nrx86/DevFolio) | A frontend practice project exploring web layouts and visual presentation. |
+| [📚 Programming Languages](https://github.com/nrx86/Programming-Languages) | Programming exercises and notebooks for exploring different languages and concepts. |
 
 ---
 
@@ -106,7 +113,6 @@ I enjoy turning what I learn into projects, experimenting with frontend interfac
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=nrx86&show_icons=true&count_private=true&include_all_commits=true&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1&icon_color=A78BFA&border_color=334155&hide_border=false&rank_icon=github" alt="GitHub statistics" />
 
 <img width="49%" src="https://streak-stats.demolab.com?user=nrx86&timezone=Asia%2FKolkata&background=0D1117&border=334155&stroke=334155&ring=8B5CF6&fire=F472B6&currStreakNum=FFFFFF&sideNums=38BDF8&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8" alt="GitHub streak statistics" />
-
 
 <br/><br/>
 
@@ -125,7 +131,7 @@ I enjoy turning what I learn into projects, experimenting with frontend interfac
 | 🐍 Python | Strengthen fundamentals and problem-solving |
 | ⚡ JavaScript | Build interactive web experiences |
 | 🔷 TypeScript | Create reusable, type-safe components |
-| 🎨 Frontend | Improve layout, styling and responsive design |
+| 🎨 Frontend | Improve layout, styling, and responsive design |
 | 🔀 Git & GitHub | Build projects and maintain a consistent workflow |
 
 </div>
@@ -149,33 +155,4 @@ I enjoy turning what I learn into projects, experimenting with frontend interfac
 ### 🤝 Let's Connect
 
 <a href="https://www.instagram.com/nrx_86/">
-  <img src="https://img.shields.io/badge/Instagram-Follow-EC4899?style=for-the-badge&logo=instagram&logoColor=white&labelColor=111827" alt="Instagram" />
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/nrx86/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=111827" alt="LinkedIn" />
-</a>
-&nbsp;
-<a href="https://github.com/nrx86">
-  <img src="https://img.shields.io/badge/GitHub-Follow-7C3AED?style=for-the-badge&logo=github&logoColor=white&labelColor=111827" alt="GitHub" />
-</a>
-
-<br/><br/>
-
-<a href="https://github.com/nrx86?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE-MY%20REPOSITORIES-38BDF8?style=for-the-badge&labelColor=0F172A" alt="Explore my repositories" />
-</a>
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,30:2563EB,65:7C3AED,100:0F172A&height=150&section=footer" alt="Blue purple cyan gradient footer" />
-
-<h3>💙 Keep Building. Keep Evolving. Keep Shipping. 🚀</h3>
-
-<img src="https://img.shields.io/badge/NR86-Baaki%20sab%20theek%2C%20bas%20chal%20ra%20hai%20%F0%9F%98%9D-8B5CF6?style=for-the-badge&labelColor=0F172A" alt="NR86 signature" />
-
-<br/>
-
-<sub>Crafted with curiosity, creativity, and one commit at a time.</sub>
-
-</div>
+<img src="https://img.shields.io/badge/Instagram-Follow-EC4899?style=for-the-badge&logo=instagram&logoColor=white&labelColor=111827"
