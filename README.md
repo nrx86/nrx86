@@ -75,177 +75,112 @@ I enjoy exploring technologies, understanding how things work and turning ideas 
 
 ---
 
-<h2>02 / TECHNOLOGY</h2>
-
-Technologies and tools I've explored through coursework, experimentation and personal projects.
-
-**LANGUAGES**
-
-<p>
-  <img src="https://img.shields.io/badge/HTML5-17212B?style=for-the-badge&logo=html5&logoColor=E8753B"/>
-  <img src="https://img.shields.io/badge/CSS3-17212B?style=for-the-badge&logo=css3&logoColor=5DADE2"/>
-  <img src="https://img.shields.io/badge/JavaScript-17212B?style=for-the-badge&logo=javascript&logoColor=F0DB4F"/>
-  <img src="https://img.shields.io/badge/Python-17212B?style=for-the-badge&logo=python&logoColor=78B8D0"/>
-  <img src="https://img.shields.io/badge/TypeScript-17212B?style=for-the-badge&logo=typescript&logoColor=5DADE2"/>
-</p>
-
-**FRAMEWORKS & LIBRARIES**
-
-<p>
-  <img src="https://img.shields.io/badge/React-17212B?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Next.js-17212B?style=for-the-badge&logo=next.js&logoColor=FFFFFF"/>
-  <img src="https://img.shields.io/badge/Vite-17212B?style=for-the-badge&logo=vite&logoColor=BD9AFF"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-17212B?style=for-the-badge&logo=tailwindcss&logoColor=36B9CC"/>
-  <img src="https://img.shields.io/badge/Chart.js-17212B?style=for-the-badge&logo=chart.js&logoColor=C88B62"/>
-</p>
-
-**TOOLS & PLATFORMS**
-
-<p>
-  <img src="https://img.shields.io/badge/Git-17212B?style=for-the-badge&logo=git&logoColor=E8753B"/>
-  <img src="https://img.shields.io/badge/GitHub-17212B?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
-  <img src="https://img.shields.io/badge/Supabase-17212B?style=for-the-badge&logo=supabase&logoColor=3FCF8E"/>
-  <img src="https://img.shields.io/badge/VS_Code-17212B?style=for-the-badge&logo=visualstudiocode&logoColor=5DADE2"/>
-</p>
-
----
-
 <h2>03 / SELECTED PROJECTS</h2>
 
-A selection of projects built through experimentation, practical learning and problem-solving.
+<p>A selection of projects built through experimentation, practical learning and problem-solving.</p>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-
-### 01. PaisaPath
-
-**Student Financial Management**
-
-A student-focused platform for managing everyday finances and developing better budgeting habits.
-
-- Expense tracking and budget management
-- Savings goals and dashboard
-- Financial insights and authentication
-- Affordability chatbot prototype
-
-**STACK**
-
-`React` `Vite` `Supabase` `Chart.js`
-
-<a href="https://github.com/nrx86/PaisaPath">SOURCE CODE ↗</a> · <a href="https://paisa-path-gamma.vercel.app/">LIVE DEMO ↗</a>
-
-<sub>STATUS: CORE PROJECT COMPLETED</sub>
-
+      <h3>01. PaisaPath</h3>
+      <p><strong>Student Financial Management</strong></p>
+      <p>A student-focused platform for managing everyday finances and developing better budgeting habits.</p>
+      <ul>
+        <li>Expense tracking and budget management</li>
+        <li>Savings goals and dashboard</li>
+        <li>Financial insights and authentication</li>
+        <li>Affordability chatbot prototype</li>
+      </ul>
+      <p><strong>STACK</strong></p>
+      <code>React</code> <code>Vite</code> <code>Supabase</code> <code>Chart.js</code>
+      <p>
+        <a href="https://github.com/nrx86/PaisaPath">SOURCE CODE ↗</a> ·
+        <a href="https://paisa-path-gamma.vercel.app/">LIVE DEMO ↗</a>
+      </p>
+      <p><sub>STATUS: CORE PROJECT COMPLETED</sub></p>
     </td>
     <td width="50%" valign="top">
-
-### 02. To-Do App
-
-**Task Management Application**
-
-A browser-based application designed to organise everyday tasks.
-
-- Create, edit and complete tasks
-- Search and filtering
-- Priority and date/time details
-- Dark and light themes
-- LocalStorage persistence
-
-**STACK**
-
-`HTML` `CSS` `JavaScript`
-
-<a href="https://github.com/nrx86/To-Do-App">SOURCE CODE ↗</a> · <a href="https://nr86-todo.netlify.app/">LIVE DEMO ↗</a>
-
-<sub>STATUS: COMPLETED</sub>
-
+      <h3>02. To-Do App</h3>
+      <p><strong>Task Management Application</strong></p>
+      <p>A browser-based application designed to organise everyday tasks.</p>
+      <ul>
+        <li>Create, edit and complete tasks</li>
+        <li>Search and filtering</li>
+        <li>Priority and date/time details</li>
+        <li>Dark and light themes</li>
+        <li>LocalStorage persistence</li>
+      </ul>
+      <p><strong>STACK</strong></p>
+      <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
+      <p>
+        <a href="https://github.com/nrx86/To-Do-App">SOURCE CODE ↗</a> ·
+        <a href="https://nr86-todo.netlify.app/">LIVE DEMO ↗</a>
+      </p>
+      <p><sub>STATUS: COMPLETED</sub></p>
     </td>
-
   </tr>
   <tr>
     <td width="50%" valign="top">
-
-### 03. NR86 Portfolio
-
-**Personal Portfolio Website**
-
-A personal website presenting my introduction, projects, technical interests and contact information.
-
-- Personal introduction
-- Project showcase
-- Skills and contact sections
-
-**STACK**
-
-`HTML` `CSS` `JavaScript`
-
-<a href="https://github.com/nrx86/NR86-portfolio">SOURCE CODE ↗</a> · <a href="https://nrx86.github.io/NR86-portfolio/">LIVE DEMO ↗</a>
-
-<sub>STATUS: COMPLETED</sub>
-
+      <h3>03. NR86 Portfolio</h3>
+      <p><strong>Personal Portfolio Website</strong></p>
+      <p>A personal website presenting my introduction, projects, technical interests and contact information.</p>
+      <ul>
+        <li>Personal introduction</li>
+        <li>Project showcase</li>
+        <li>Skills and contact sections</li>
+      </ul>
+      <p><strong>STACK</strong></p>
+      <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
+      <p>
+        <a href="https://github.com/nrx86/NR86-portfolio">SOURCE CODE ↗</a> ·
+        <a href="https://nrx86.github.io/NR86-portfolio/">LIVE DEMO ↗</a>
+      </p>
+      <p><sub>STATUS: COMPLETED</sub></p>
     </td>
     <td width="50%" valign="top">
-
-### 04. NextBites
-
-**Food & Recipe Showcase**
-
-A food-focused web project featuring menu items and preparation instructions.
-
-- Food and menu cards
-- Recipe information
-- Component-based interface
-
-**STACK**
-
-`Next.js` `React` `TypeScript`
-
-<a href="https://github.com/nrx86/nextbites">SOURCE CODE ↗</a> · <a href="https://nrx86.github.io/nextbites">LIVE DEMO ↗</a>
-
-<sub>STATUS: IN DEVELOPMENT</sub>
-
+      <h3>04. NextBites</h3>
+      <p><strong>Food &amp; Recipe Showcase</strong></p>
+      <p>A food-focused web project featuring menu items and preparation instructions.</p>
+      <ul>
+        <li>Food and menu cards</li>
+        <li>Recipe information</li>
+        <li>Component-based interface</li>
+      </ul>
+      <p><strong>STACK</strong></p>
+      <code>Next.js</code> <code>React</code> <code>TypeScript</code>
+      <p>
+        <a href="https://github.com/nrx86/nextbites">SOURCE CODE ↗</a> ·
+        <a href="https://nrx86.github.io/nextbites">LIVE DEMO ↗</a>
+      </p>
+      <p><sub>STATUS: IN DEVELOPMENT</sub></p>
     </td>
-
   </tr>
   <tr>
     <td width="50%" valign="top">
-
-### 05. PixelPulse
-
-**Visual Image Discovery Concept**
-
-A visual encyclopedia concept intended to help users discover photographs related to searched topics.
-
-- Topic-based image discovery concept
-- Planned collection of 12 related photographs
-- Interface and functionality under development
-
-**STACK**
-
-`HTML` `CSS` `JavaScript`
-
-<a href="https://github.com/nrx86/PixelPulse">SOURCE CODE ↗</a> · <a href="https://nrx86.github.io/PixelPulse/">LIVE DEMO ↗</a>
-
-<sub>STATUS: IN DEVELOPMENT</sub>
-
+      <h3>05. PixelPulse</h3>
+      <p><strong>Visual Image Discovery Concept</strong></p>
+      <p>A visual encyclopedia concept intended to help users discover photographs related to searched topics.</p>
+      <ul>
+        <li>Topic-based image discovery concept</li>
+        <li>Planned collection of 12 related photographs</li>
+        <li>Interface and functionality under development</li>
+      </ul>
+      <p><strong>STACK</strong></p>
+      <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
+      <p>
+        <a href="https://github.com/nrx86/PixelPulse">SOURCE CODE ↗</a> ·
+        <a href="https://nrx86.github.io/PixelPulse/">LIVE DEMO ↗</a>
+      </p>
+      <p><sub>STATUS: IN DEVELOPMENT</sub></p>
     </td>
     <td width="50%" valign="top">
-
-### MORE IN THE WORKS
-
-**Experiments, learning and new ideas.**
-
-Explore the additional repositories below for more of my development practice.
-
-<sub>PROJECTS · EXPERIMENTS · CONTINUOUS LEARNING</sub>
-
+      <h3>MORE IN THE WORKS</h3>
+      <p><strong>Experiments, learning and new ideas.</strong></p>
+      <p>Explore the additional repositories below for more of my development practice.</p>
+      <p><sub>PROJECTS · EXPERIMENTS · CONTINUOUS LEARNING</sub></p>
     </td>
-
   </tr>
 </table>
-
----
 
 <h2>04 / OTHER WORK & EXPERIMENTS</h2>
 
