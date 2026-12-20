@@ -1,158 +1,147 @@
-<!-- ═══════════════ NR86 • DEVELOPER PROFILE ═══════════════ -->
+# Nikhil Raj
 
-<div align="center">
+### B.Tech CSE Student & Aspiring Software Developer
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F172A,35:2563EB,70:7C3AED,100:06B6D4&text=NIKHIL%20RAJ&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=NR86%20%E2%80%A2%20Developer%20in%20Progress&descAlignY=58&descSize=18&animation=fadeIn" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=800&color=38BDF8&center=true&vCenter=true&repeat=true&width=700&height=50&lines=B.Tech+CSE+Student+%F0%9F%8E%93;Frontend+Developer+in+Progress+%F0%9F%92%BB;Python+%7C+JavaScript+%7C+TypeScript;Building+Ideas+One+Commit+at+a+Time+%E2%9C%A8" alt="Typing SVG" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/STATUS-ALWAYS%20LEARNING-06B6D4?style=for-the-badge&labelColor=0F172A" />
-<img src="https://img.shields.io/badge/FOCUS-WEB%20DEVELOPMENT-8B5CF6?style=for-the-badge&labelColor=0F172A" />
-<img src="https://img.shields.io/badge/MODE-BUILD%20%26%20REPEAT-EC4899?style=for-the-badge&labelColor=0F172A" />
-
-<br/><br/>
-
-[![Portfolio](https://img.shields.io/badge/🌐_PORTFOLIO-Visit-2563EB?style=for-the-badge)](https://github.com/nrx86/NR86-portfolio)
-[![GitHub](https://img.shields.io/badge/GITHUB-nrx86-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nrx86)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nrx86/)
-
-</div>
+*Learning. Building. Improving.*
 
 ---
 
-## `01` — The Developer Behind NR86
+## About Me
 
-<img align="right" width="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nrx86&layout=donut&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0&hide_border=true" />
+Hi! I'm **Nikhil Raj**, a B.Tech Computer Science student interested in software development and building practical digital projects.
 
-Hey! I'm **Nikhil Raj**, a B.Tech Computer Science student exploring the world of software development.
+I'm currently strengthening my programming and web development fundamentals while exploring different technologies through hands-on projects.
 
-I enjoy turning what I learn into projects, experimenting with frontend interfaces, and improving my coding fundamentals one problem at a time.
-
-- 🎓 Computer Science & Engineering
-- 💻 Learning by building real projects
-- 🌌 Interested in web development and software engineering
-- 🧩 Practising programming and problem-solving
-- 🤝 Open to collaboration and learning opportunities
-
-<br clear="right"/>
+- 🎓 B.Tech Computer Science student
+- 💻 Interested in web development and software engineering
+- 🛠️ Learning by building, experimenting and solving problems
+- 🚀 Working on personal projects and improving my development skills
 
 ---
 
-## `02` — My Tech Universe
+## Tech Stack
 
-<div align="center">
+**Languages & Web Technologies**
 
-### 💠 Languages
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,html,css&theme=dark" alt="Python, JavaScript, TypeScript, HTML and CSS" />
+**Frameworks & Libraries**
 
-### 🛠️ Tools & Workflow
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chart.js&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,windows&theme=dark" alt="Git, GitHub, VS Code and Windows" />
+**Tools & Platforms**
 
-<br/>
-
-<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" />
-<img src="https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-
-</div>
-
----
-
-## `03` — Selected Projects
-
-A collection of projects where I experiment, build, and turn ideas into working applications.
-
-<div align="center">
-
-<a href="https://github.com/nrx86/nextbites">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=nrx86&repo=nextbites&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1&icon_color=8B5CF6&border_color=334155" alt="NextBites repository card" />
-</a>
-<a href="https://github.com/nrx86/PixelPulse">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=nrx86&repo=PixelPulse&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1&icon_color=8B5CF6&border_color=334155" alt="PixelPulse repository card" />
-</a>
-
-<a href="https://github.com/nrx86/Project-Atlas">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=nrx86&repo=Project-Atlas&bg_color=0D1117&title_color=A78BFA&text_color=CBD5E1&icon_color=38BDF8&border_color=334155" alt="Project Atlas repository card" />
-</a>
-<a href="https://github.com/nrx86/product-showcase">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=nrx86&repo=product-showcase&bg_color=0D1117&title_color=F472B6&text_color=CBD5E1&icon_color=38BDF8&border_color=334155" alt="Product Showcase repository card" />
-</a>
-
-<a href="https://github.com/nrx86/NR86-portfolio">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=nrx86&repo=NR86-portfolio&bg_color=0D1117&title_color=34D399&text_color=CBD5E1&icon_color=38BDF8&border_color=334155" alt="NR86 Portfolio repository card" />
-</a>
-
-</div>
-
-### 🌐 Project Showcase
-
-| Project | What's inside |
-|:--|:--|
-| [🍔 NextBites](https://github.com/nrx86/nextbites) | A recipe discovery app featuring dynamic recipe pages, error handling, and GitHub Pages deployment. |
-| [🖼️ PixelPulse](https://github.com/nrx86/PixelPulse) | An image discovery experience exploring API integration and interactive frontend design. |
-| [⚙️ Project Atlas](https://github.com/nrx86/Project-Atlas) | A hands-on development workspace for practising coding, environment setup, and Git workflows. |
-| [🛍️ Product Showcase](https://github.com/nrx86/product-showcase) | A product-focused frontend project built around reusable, type-safe TypeScript components. |
-| [🌌 NR86 Portfolio](https://github.com/nrx86/NR86-portfolio) | My personal developer portfolio showcasing my work, skills, and coding journey. |
-| [📋 To-Do App](https://github.com/nrx86/To-Do-App) | A task management interface focused on CSS styling and frontend fundamentals. |
-| [🧪 CA-Assessment](https://github.com/nrx86/CA-Assessment) | A collection of Python coding exercises and programming assessment solutions. |
-| [🌐 DevFolio](https://github.com/nrx86/DevFolio) | A frontend practice project exploring web layouts and visual presentation. |
-| [📚 Programming Languages](https://github.com/nrx86/Programming-Languages) | Programming exercises and notebooks for exploring different languages and concepts. |
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 ---
 
-## `04` — GitHub Analytics
+## Featured Projects
 
-<div align="center">
+### 01. PaisaPath
+**Student Financial Management Platform**
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nrx86&show_icons=true&count_private=true&include_all_commits=true&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1&icon_color=A78BFA&border_color=334155&hide_border=false&rank_icon=github" alt="GitHub statistics" />
+A platform designed to help students manage their finances through expense tracking, budgeting, savings goals and financial insights.
 
-<img width="49%" src="https://streak-stats.demolab.com?user=nrx86&timezone=Asia%2FKolkata&background=0D1117&border=334155&stroke=334155&ring=8B5CF6&fire=F472B6&currStreakNum=FFFFFF&sideNums=38BDF8&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8" alt="GitHub streak statistics" />
+- Expense tracking and budget management
+- Savings goals and visual dashboard
+- Insights and user authentication
+- "Can I Afford This?" chatbot — currently a prototype, with further functionality planned.
 
-<br/><br/>
+**Technologies:** React, Vite, Supabase, Chart.js
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=nrx86&bg_color=0D1117&color=CBD5E1&line=38BDF8&point=F472B6&area=true&area_color=312E81&hide_border=true&custom_title=THE%20CONTRIBUTION%20TIMELINE" alt="Contribution activity graph" />
+[Repository](https://github.com/nrx86/PaisaPath) · [Live Demo](https://paisa-path-gamma.vercel.app/)
 
-</div>
+### 02. To-Do App
+**Task Management Application**
+
+A task management application with features for organising and managing everyday tasks.
+
+- Create, edit and complete tasks
+- Search and task filtering
+- Priority and date/time details
+- Dark and light themes
+- Browser-based data persistence
+
+**Technologies:** HTML, CSS, JavaScript
+
+[Repository](https://github.com/nrx86/To-Do-App) · [Live Demo](https://nr86-todo.netlify.app/)
+
+### 03. NR86 Portfolio
+**Personal Portfolio Website**
+
+My personal portfolio website, created to present my introduction, projects, skills and contact information.
+
+**Technologies:** HTML, CSS, JavaScript
+
+[Repository](https://github.com/nrx86/NR86-portfolio) · [Live Demo](https://nrx86.github.io/NR86-portfolio/)
+
+### 04. NextBites
+**Food & Recipe Showcase**
+
+A food-focused web project featuring four cards that introduce menu items and provide recipes or preparation instructions.
+
+**Technologies:** Next.js, React, TypeScript
+
+[Repository](https://github.com/nrx86/nextbites) · [Live Demo](https://nrx86.github.io/nextbites)
+
+### 05. PixelPulse
+**Visual Image Discovery Platform**
+
+A mini visual encyclopedia concept where users can search for topics and discover a collection of 12 related photographs.
+
+For example, searching for a person or subject such as Virat Kohli is intended to display 12 relevant images.
+
+**Technologies:** HTML, CSS, JavaScript
+
+[Repository](https://github.com/nrx86/PixelPulse) · [Live Demo](https://nrx86.github.io/PixelPulse/)
 
 ---
 
-## `05` — Current Quest
+## Other Work & Experiments
 
-<div align="center">
-
-| Quest | Mission |
-|:--|:--|
-| 🐍 Python | Strengthen fundamentals and problem-solving |
-| ⚡ JavaScript | Build interactive web experiences |
-| 🔷 TypeScript | Create reusable, type-safe components |
-| 🎨 Frontend | Improve layout, styling, and responsive design |
-| 🔀 Git & GitHub | Build projects and maintain a consistent workflow |
-
-</div>
+| Project | Description | Technologies |
+|---|---|---|
+| [DevFolio](https://github.com/nrx86/DevFolio) | Experimental portfolio for practising web development fundamentals. | HTML, CSS, JavaScript |
+| [Project Atlas](https://github.com/nrx86/Project-Atlas) | Coursework exercises involving Git Bash, command-line operations and Git/GitHub workflows. | HTML, JavaScript, Python |
+| [Python Fundamentals](https://github.com/nrx86/Python-Fundamentals) | Python programming practice covering conditionals, loops, functions and problem-solving exercises. | Python, HTML, CSS |
+| [Shipyard](https://github.com/nrx86/Shipyard) | Website currently under development. Project details will be added as development progresses. | Next.js, React, TypeScript, Tailwind CSS |
 
 ---
 
-## `06` — Beyond the Code 🌌
+## GitHub Statistics
 
-<div align="center">
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=nrx86&show_icons=true&theme=transparent&hide_border=true&title_color=5DADE2&icon_color=5DADE2&text_color=9CA3AF&rank_icon=github" height="165" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nrx86&layout=compact&theme=transparent&hide_border=true&title_color=5DADE2&text_color=9CA3AF" height="165" alt="Most used programming languages" />
+</p>
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Inspirational developer quote" />
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nrx86&bg_color=0d1117&color=5DADE2&line=36B9CC&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+</p>
 
-<br/><br/>
+---
 
-<img src="https://img.shields.io/badge/BUILD-Create%20Something%20Cool-06B6D4?style=for-the-badge&labelColor=0F172A" />
-<img src="https://img.shields.io/badge/LEARN-Never%20Stop%20Exploring-8B5CF6?style=for-the-badge&labelColor=0F172A" />
-<img src="https://img.shields.io/badge/REPEAT-One%20Commit%20at%20a%20Time-EC4899?style=for-the-badge&labelColor=0F172A" />
+## Let's Connect
 
-<br/><br/>
+I'm always interested in connecting with people who enjoy technology, learning and building things.
 
-### 🤝 Let's Connect
+- **Email:** nikkraj86@gmail.com
+- **LinkedIn:** [linkedin.com/in/nrx86](https://www.linkedin.com/in/nrx86/)
+- **GitHub:** [github.com/nrx86](https://github.com/nrx86)
 
-<a href="https://www.instagram.com/nrx_86/">
-<img src="https://img.shields.io/badge/Instagram-Follow-EC4899?style=for-the-badge&logo=instagram&logoColor=white&labelColor=111827"
+---
+
+<p align="center">
+  <sub>Thanks for visiting my profile. Keep learning, keep building.</sub>
+</p>
