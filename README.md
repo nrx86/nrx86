@@ -1,3 +1,13 @@
+<p align="center">
+  <img
+    src="Nikhil Raj GitHub Profile Banner.png"
+    alt="Nikhil Raj | B.Tech CSE Student & Aspiring Software Developer"
+    width="100%"
+  />
+</p>
+
+<br/>
+
 # Nikhil Raj
 
 ### B.Tech CSE Student & Aspiring Software Developer
