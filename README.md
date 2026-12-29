@@ -190,7 +190,7 @@
       <strong>Multi-User Stationery Management System</strong>
       <p>A Flask-based shop management application where each registered user gets a private workspace for day-to-day stationery operations.</p>
       <ul>
-        <li>Unified account registration and sign-in</li>
+        <li>Unified account registration and sign-in with show/hide password controls</li>
         <li>Private, workspace-isolated inventory and sales</li>
         <li>Dashboard, billing and sales history</li>
         <li>PostgreSQL persistence and Vercel deployment</li>
