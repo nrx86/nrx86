@@ -187,24 +187,24 @@
   <tr>
     <td width="50%" valign="top">
       <h3>06. STATIONERY DESK</h3>
-      <strong>Stationery Billing & Inventory System</strong>
-      <p>A web-based administrator workspace for managing stationery products, inventory and shop billing.</p>
+      <strong>Multi-User Stationery Management System</strong>
+      <p>A Flask-based shop management application where each registered user gets a private workspace for day-to-day stationery operations.</p>
       <ul>
-        <li>Product and inventory management</li>
-        <li>Billing and sales workflows</li>
-        <li>Private administrator sign-in</li>
-        <li>Production deployment on Vercel</li>
+        <li>Unified account registration and sign-in</li>
+        <li>Private, workspace-isolated inventory and sales</li>
+        <li>Dashboard, billing and sales history</li>
+        <li>PostgreSQL persistence and Vercel deployment</li>
       </ul>
       <strong>TECH</strong>
       <p><code>Python</code> <code>Flask</code> <code>PostgreSQL</code> <code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
       <a href="https://github.com/nrx86/stationery-shop-system">SOURCE ↗</a> &nbsp;·&nbsp;
       <a href="https://stationerydesk.vercel.app/">LIVE APP ↗</a>
-      <p><sub>DEPLOYED · ACTIVE DEVELOPMENT</sub></p>
+      <p><sub>DEPLOYED · PRIVATE WORKSPACES</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3>PROJECT NOTE</h3>
-      <strong>Built for real shop operations</strong>
-      <p>Designed around a clear administrator workflow, with a production database and a dedicated Vercel deployment.</p>
+      <strong>One application. Separate workspaces.</strong>
+      <p>Users sign in or register, then enter the same management application. Each account's products, stock, sales and dashboard data are kept separate from other users.</p>
     </td>
   </tr>
 </table>
