@@ -74,6 +74,7 @@
   <img src="https://img.shields.io/badge/Vite-17212B?style=flat-square&logo=vite&logoColor=BD9AFF">
   <img src="https://img.shields.io/badge/Tailwind_CSS-17212B?style=flat-square&logo=tailwindcss&logoColor=36B9CC">
   <img src="https://img.shields.io/badge/Chart.js-17212B?style=flat-square&logo=chart.js&logoColor=C88B62">
+  <img src="https://img.shields.io/badge/Flask-17212B?style=flat-square&logo=flask&logoColor=FFFFFF">
 </p>
 
 <p><strong>03 — TOOLS & PLATFORMS</strong></p>
@@ -82,6 +83,8 @@
   <img src="https://img.shields.io/badge/Git-17212B?style=flat-square&logo=git&logoColor=E8753B">
   <img src="https://img.shields.io/badge/GitHub-17212B?style=flat-square&logo=github&logoColor=FFFFFF">
   <img src="https://img.shields.io/badge/Supabase-17212B?style=flat-square&logo=supabase&logoColor=3FCF8E">
+  <img src="https://img.shields.io/badge/PostgreSQL-17212B?style=flat-square&logo=postgresql&logoColor=78B8D0">
+  <img src="https://img.shields.io/badge/Vercel-17212B?style=flat-square&logo=vercel&logoColor=FFFFFF">
   <img src="https://img.shields.io/badge/VS_Code-17212B?style=flat-square&logo=visualstudiocode&logoColor=5DADE2">
 </p>
 
@@ -193,14 +196,15 @@
         <li>Unified account registration and sign-in with show/hide password controls</li>
         <li>Five starter products provisioned in every customer workspace</li>
         <li>Private, workspace-isolated inventory and sales</li>
-        <li>Dashboard, billing and sales history</li>
+        <li>Dashboard, billing, discounts and sales history</li>
+        <li>Stock validation, automatic stock deductions and receipts</li>
         <li>PostgreSQL persistence and Vercel deployment</li>
       </ul>
       <strong>TECH</strong>
       <p><code>Python</code> <code>Flask</code> <code>PostgreSQL</code> <code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
       <a href="https://github.com/nrx86/stationery-shop-system">SOURCE ↗</a> &nbsp;·&nbsp;
       <a href="https://stationerydesk.vercel.app/">LIVE APP ↗</a>
-      <p><sub>DEPLOYED · PRIVATE WORKSPACES</sub></p>
+      <p><sub>V1.0 COMPLETED · LIVE</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3>PROJECT NOTE</h3>
